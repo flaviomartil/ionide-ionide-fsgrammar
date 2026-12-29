@@ -827,7 +827,7 @@
                     ]
                 },
                 {
-                    "match": "(:)\\s*([?[:alpha:]0-9'`^._ ]+)(\\|\\s*(null))?",
+                    "match": "(:)\\s*([?[:alpha:]0-9'`^._ ]+)((\\|)\\s*(null))?",
                     "captures": {
                         "1": {
                             "name": "keyword.symbol.fsharp"
@@ -836,6 +836,9 @@
                             "name": "entity.name.type.fsharp"
                         },
                         "4": {
+                            "name": "keyword.symbol.fsharp"
+                        },
+                        "5": {
                             "name": "entity.name.type.fsharp"
                         }
                     }
@@ -1856,7 +1859,7 @@
                     "match": "(\\(|\\))"
                 },
                 {
-                    "match": "(\\?{0,1})([[:alpha:]0-9'`^._]+|``[[:alpha:]0-9'`^:,._ ]+``)\\s*(:{0,1})(\\s*([?[:alpha:]0-9'`<>._ ]+)){0,1}(\\|\\s*(null))?",
+                    "match": "(\\?{0,1})([[:alpha:]0-9'`^._]+|``[[:alpha:]0-9'`^:,._ ]+``)\\s*(:{0,1})(\\s*([?[:alpha:]0-9'`<>._ ]+)){0,1}((\\|)\\s*(null))?",
                     "captures": {
                         "1": {
                             "name": "keyword.symbol.fsharp"
@@ -1871,6 +1874,9 @@
                             "name": "entity.name.type.fsharp"
                         },
                         "7": {
+                            "name": "keyword.symbol.fsharp"
+                        },
+                        "8": {
                             "name": "entity.name.type.fsharp"
                         }
                     }
@@ -2327,10 +2333,10 @@
                             "match": "(\\|)\\s*(null)\\b",
                             "captures": {
                                 "1": {
-                                    "name": "keyword.symbol.fsharp"
+                                    "name": "entity.name.type.fsharp"
                                 },
                                 "2": {
-                                    "name": "constant.other.fsharp"
+                                    "name": "entity.name.type.fsharp"
                                 }
                             }
                         },

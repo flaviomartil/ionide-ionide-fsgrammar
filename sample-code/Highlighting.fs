@@ -128,3 +128,8 @@ let afterQuery = 42
 type First() = class end
 and Second(y: string) = member _.Y = y
 and Third private (x: int) = member _.X = x
+
+// Nullness in generic type arguments and comparison operators (#234)
+let f x y = x<10 || y>5
+let g x = x<0 |> not
+let convert = id<Map<int, string | null>> Map.empty
